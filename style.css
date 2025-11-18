@@ -1,57 +1,85 @@
-.barra1 {
-    background-color: green;
-    width: 500px;
-    height: 80px;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
-
-}
-
-
-.barra2 {
-    background-color: red;
-    width: 500px;
-    height: 80px;
-    display: grid;
-
-}
-
-.contenedor {
-   
-    width: 500px;
-    height: 120px;
+body{
+    margin: 40px;
     display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.encabezado{   
+    width: 100vh;
+    max-width: 100vh;
+    display: grid;
+    gap: 15px;
+    
+}
+.navbar-container {
+    background-color: teal;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+    }
 
-
+.box1, .box{
+    background-color: gold;
+    height: 60px;
 }
 
+.banner {
+    background-color: red;
+    height: 70px;
+}
+
+.banner1{
+    background-color: gold;
+    padding: 10px;
+    margin: 10px;
+}
+
+.principal {
+    width: 100vh;
+    max-width: 100vh;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+}
 .columna1 {
-    background-color: pink;
-    width: 304px;
-    height: 120px;
-
-
-   
-
+    background-color: teal;
+    padding: 15px;
+    display: grid;
+    gap: 10px;
+    grid-auto-columns: 1fr 1fr;
+}
+.item{
+    background-color: gold;
+    height: 40px;
+}
+.comentario{
+    grid-column: span 2;
+    background:gold;
+    height: 80px;
 }
 
 .columna2 {
-    background-color: pink;
-    width: 180px;
-    height: 120px;
-
-
-
-
-}
-footer{
- background-color: yellow;
-    width: 500px;
-    height: 80px;
+    background-color: red;
+    padding: 20px;
     display: grid;
+    gap: 10px;
+ }
+
+ .opcion{
+    background: gold;
+    height: 60px;
+ }
 
 
+.pie{
+    width: 95vh;
+    max-width: 95vh;
+    background: black;
+    padding: 5vh;
+}
+.contacto{
+    background: gold;
+    height: 50vh;
 }
